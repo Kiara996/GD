@@ -37,8 +37,6 @@ public class Main {
 
         String tipeBayar = "";
         
-        // Switch pertama: Menentukan tipe pembayaran berdasarkan input angka
-        while (true) {
         switch (pilihan) {
             case "1":
                 tipeBayar = "EWallet";
@@ -60,7 +58,6 @@ public class Main {
 
         System.out.println("----------------------------------");
         
-        // Switch kedua: Mengatur output pesan
         if (statusPembayaran) {
             switch (tipeBayar) {
                 case "EWallet":
